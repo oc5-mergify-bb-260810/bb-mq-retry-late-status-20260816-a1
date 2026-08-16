@@ -1,0 +1,8 @@
+queue_rules:
+  - name: default
+    queue_conditions: []
+    merge_conditions:
+      - check-success = BB_RETRY_LATE_STATUS_Q7N4
+    max_checks_retries: 1
+    checks_timeout: 5 minutes
+    merge_method: merge
